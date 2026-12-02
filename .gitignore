@@ -1,0 +1,21 @@
+# Private material: baselines, papers, experiments and results (never public)
+private/
+
+# Outputs and third-party code (see README)
+outputs/
+third_party/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors and local tools
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

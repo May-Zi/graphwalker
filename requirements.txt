@@ -1,0 +1,10 @@
+# GraphWalker runtime (Python 3.10+; tested with 3.12)
+numpy>=2.0
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+pillow>=10.0
+numpy-quaternion>=2023.0
+torch>=2.0            # the CPU build is enough; CUDA is used only when available
+# optional: interactive graph view (run_graphwalker.py skips it without plotly)
+plotly>=5.0
